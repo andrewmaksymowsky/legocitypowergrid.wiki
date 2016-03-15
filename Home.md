@@ -1,3 +1,3 @@
 This wiki will document the progress on the Lego City Power Distribution project for the University of Toronto's ECE243 course. ECE243 is a computer organization course that teaches assembly programming on the Altera NIOS II soft processor platform. This project is for the session run in the term of Spring 2016. The project author's are Andrew Maksymowsky and Sarina Sit.
 
-![](https://drive.google.com/file/d/0B4j2NjQGBMqpaWFBRHZCNDY2MEU/view)
+![](https://drive.google.com/open?id=0B4j2NjQGBMqpaWFBRHZCNDY2MEU)
